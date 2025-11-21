@@ -1,0 +1,89 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Inter, sans-serif;
+    background: #000;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+  
+  /* ---- Animated Background like DartAI ---- */
+  .bg-anim {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -3;
+    background: radial-gradient(circle at center, #1a1a1a, #000);
+  }
+  
+  /* Moving floating gradient */
+  .bg-gradient {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    background: radial-gradient(
+      600px circle at var(--mx) var(--my),
+      rgba(120, 80, 255, 0.25),
+      transparent 60%
+    );
+    transition: background 0.1s ease-out;
+  }
+  
+  /* Noise grain layer */
+  .bg-noise {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    background-image: url("https://grainy-gradients.vercel.app/noise.png");
+    opacity: 0.12;
+  }
+  
+  /* ---- Cards ---- */
+  .card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    border-radius: 18px;
+    padding: 22px;
+    margin-top: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    animation: fadeIn 0.6s ease;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0px); }
+  }
+  
+  /* ---- Inputs ---- */
+  .input {
+    width: 100%;
+    padding: 12px 14px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    color: white;
+    outline: none;
+  }
+  
+  .button {
+    padding: 12px 22px;
+    background: #7a5bff;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s ease;
+  }
+  
+  .button:hover {
+    background: #9174ff;
+  }
+  

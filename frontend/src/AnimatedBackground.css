@@ -1,0 +1,24 @@
+.animated-bg {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+  
+    background: radial-gradient(
+          circle at center,
+          rgba(255, 200, 255, 0.5),
+          rgba(180, 200, 255, 0.4),
+          rgba(200, 255, 240, 0.35),
+          rgba(255, 255, 255, 0.2)
+        ),
+        url("https://grainy-gradients.vercel.app/noise.svg");
+  
+    background-size: 200% 200%, cover;
+    animation: slowMove 15s ease-in-out infinite alternate;
+    filter: blur(0px) brightness(1.15);
+  }
+  
+  @keyframes slowMove {
+    0% { background-position: 40% 40%; }
+    100% { background-position: 60% 60%; }
+  }
+  
